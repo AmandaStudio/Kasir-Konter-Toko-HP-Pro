@@ -1,0 +1,18 @@
+{
+  "name": "kasir-toko-hp-pro",
+  "version": "1.0.0",
+  "description": "Aplikasi Kasir Konter & Toko Handphone Offline/Online dengan Cetak Bluetooth, Struk WA, dan Laporan Laba Rugi",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo 'Static web assets ready'"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^6.0.0",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}
